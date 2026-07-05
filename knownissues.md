@@ -1,4 +1,4 @@
+- Profile character image opacity broken (visual)
 - Rolimon API failing error 403 (self-resolves over time)
 - Request failing error 429 (self-resolves over time)
-- "[TITLE UNAVAILABLE]" Errors on experience names (rare)
 - Login deeplinks for older iOS versions may fail

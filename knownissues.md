@@ -1,4 +1,3 @@
-- Profile character image opacity broken (visual)
-- Rolimon API failing error 403 (self-resolves over time)
+- Keyboard doesn't expand draw for Vault connection
 - Request failing error 429 (self-resolves over time)
 - Login deeplinks for older iOS versions may fail

@@ -1,4 +1,4 @@
-- Alytica is NOT tweaked for iPad *yet
+- Alytica is NOT tweaked for iPad *yet—scaling issues expected
 - Developer Icon loading screen expected for testing phase & will be resolved
 - Request failing error 429 (self-resolves over time)
 - Login deeplinks for older iOS versions may fail

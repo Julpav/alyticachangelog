@@ -1,3 +1,4 @@
-- Keyboard doesn't expand draw for Vault connection
+- Alytica is NOT tweaked for iPad *yet
+- Developer Icon loading screen expected for testing phase & will be resolved
 - Request failing error 429 (self-resolves over time)
 - Login deeplinks for older iOS versions may fail

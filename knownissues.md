@@ -1,3 +1,4 @@
+- Vault widgets on Android seem to be relatively broken
 - Alytica is NOT tweaked for iPad *yet—scaling issues expected
 - Developer Icon loading screen expected for testing phase & will be resolved
 - Request failing error 429 (self-resolves over time)
